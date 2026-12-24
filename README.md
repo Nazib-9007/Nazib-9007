@@ -1,12 +1,12 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Nazib
+![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Nazib
 ==============================================================================================================================
 
-Software Engineering & Ai/ML Engineer
+## Software Engineering & Ai/ML Engineer
 -------------------------------------
 
 I am an undergraduate student pursuing a Bachelor of Science in Information and Communication Engineering (ICE) at Bangladesh University of Professionals (BUP), Dhaka, Bangladesh.
 
-I have a foundational understanding of programming languages, including C, C++, Java, JavaScript, Typescript, Javascript library (React Js) and Python, along with practical experience in HTML and CSS. I am passionate about technology and continuously exploring opportunities to expand my knowledge and technical expertise.
+I have a foundational understanding of programming languages, including C, C++, Java, JavaScript, Typescript, Javascript library (React Js) and Python. I am passionate about technology and continuously exploring opportunities to expand my knowledge and technical expertise.
 
 My primary areas of interest include Full-Stack Web Development, Software Engineering, Artificial Intelligence (AI), and Machine Learning (ML). I enjoy learning new technologies, solving problems, and building practical solutions that address real-world challenges.
 
@@ -35,7 +35,7 @@ src="https://img.shields.io/github/followers/Nazib-9007?logo=github&style=for-th
 
 <a href="https://github.com/Nazib-9007" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nazib-9007&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=ffffff&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
-### Support Me
+## Support Me
 
 <ul style="list-style-type: none; margin: 0;">
 
